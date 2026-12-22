@@ -118,6 +118,21 @@ Requires **Node.js** and **Yarn**.
 
 ---
 
+---
+
+## 🆓 Free alternative to paid tools
+
+OpenSkill is free and open to use. It replaces paid course subscriptions with auto-built YouTube curricula:
+
+| Paid tool | What people pay for | Free alternative in OpenSkill |
+| :--- | :--- | :--- |
+| **Skillshare Premium** | Subscription for creative and tech classes | Free zero-to-master courses assembled from top YouTube lessons |
+| **Coursera Plus** | Subscription for certificates and courses | Free structured curricula across 1,000+ skills with progress tracking |
+| **Udemy paid courses** | Per-course purchases | Free AI-ordered lessons with no per-course payment |
+| **MasterClass** | Subscription for expert-led classes | Free lessons from ranked YouTube teachers in a guided sequence |
+| **LinkedIn Learning** | Subscription for professional courses | Free learning paths with notes, streaks and local progress |
+| **Pluralsight** | Subscription for tech courses | Free skill directory across 22 fields with no account required |
+
 ## 📄 License
 
 This project is **free and open** for anyone to use. Learn, share, and build on it.
