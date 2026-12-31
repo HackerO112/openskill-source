@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="OpenSkill — Give a playlist a syllabus." />
 
-[How to use](#guide-1)　·　[Run it locally](#guide-2)　·　[How it was built](#guide-3)
+[Visual tour](#tour)　·　[How to use](#guide-1)　·　[Run it locally](#guide-2)　·　[How it was built](#guide-3)
 
 # OpenSkill
 
@@ -12,6 +12,18 @@ Start with a specific skill, such as editing a short video. OpenSkill organizes 
 <sub>I used Zite AI to build this app. The development notes below describe the process.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Find a first lesson
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="OpenSkill home page with the Explore action and a grid of learning fields." /></a>
+
+<sub>Local render of the Hero and FieldGrid components with a substitute button component. The course backend is disconnected.</sub>
+
+1. Select **Explore** or choose a field such as Programming & Tech.
+2. Pick a skill and open its course outline.
+3. Start a lesson and return to **My Learning** to continue.
 
 ## 🚀 What is it?
 
