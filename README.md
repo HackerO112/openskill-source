@@ -1,27 +1,15 @@
-# 🎯 OpenSkill
+<img src=".github/readme-cover.svg" width="100%" alt="OpenSkill — Give a playlist a syllabus." />
 
-> **A free, open, Skillshare-style learning site for anyone.**  
-> 🌐 **Live app:** https://openskill.zite.so/
+[How to use](#guide-1)　·　[Run it locally](#guide-2)　·　[How it was built](#guide-3)
 
-<p align="center">
-  <a href="https://openskill.zite.so/" target="_blank">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-openskill.zite.so-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Demo" />
-  </a>
-  <img src="https://img.shields.io/badge/Skills-1K%2B-blueviolet?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="Skills" />
-  <img src="https://img.shields.io/badge/Fields-22-brightgreen?style=for-the-badge&logo=book&logoColor=white" alt="Fields" />
-  <img src="https://img.shields.io/badge/Price-FREE-ef4444?style=for-the-badge&logo=money&logoColor=white" alt="Free" />
-  <img src="https://img.shields.io/badge/Privacy-Browser--Only-10b981?style=for-the-badge&logo=shield&logoColor=white" alt="Privacy" />
-</p>
+# OpenSkill
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/ZiteJS-AI-8B5CF6?style=for-the-badge&logo=node-js&logoColor=white" alt="ZiteJS" />
-  <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube API" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini API" />
-</p>
+Start with a specific skill, such as editing a short video. OpenSkill organizes YouTube lessons into an ordered course so you can move from one topic to the next.
+
+> **Choose a manageable goal**  
+> “Edit a 30-second clip” gives you a concrete way to evaluate a course on video editing.
+
+<sub>I used Zite AI to build this app. The development notes below describe the process.</sub>
 
 ---
 
@@ -69,6 +57,8 @@ Move your progress and notes between devices without creating an account.
 
 ---
 
+<a name="guide-1"></a>
+
 ## 🧭 How to use
 
 1. **Browse** the skill directory or search for what you want to learn.
@@ -92,11 +82,15 @@ Move your progress and notes between devices without creating an account.
 
 ---
 
+<a name="guide-3"></a>
+
 ## 🤖 How it was built
 
-This project was **completely created with the help of Zite AI (vibe coding)** — from scaffold to running app — and integrates the **YouTube API** and **Gemini API**. It was built by describing what OpenSkill should do and letting Zite AI generate the structure, components, and course-building logic, then refining it into the live app at https://openskill.zite.so/.
+This project was **completely created with the help of Zite AI (vibe coding)** — from scaffold to running app — and integrates the **YouTube API** and **Gemini API**. It was built by describing what OpenSkill should do and letting Zite AI generate the structure, components, and course-building logic, then refining it into the app.
 
 ---
+
+<a name="guide-2"></a>
 
 ## 🛠️ Run it locally
 
@@ -115,8 +109,6 @@ yarn preview
 ```
 
 Requires **Node.js** and **Yarn**.
-
----
 
 ---
 
@@ -140,5 +132,5 @@ This project is **free and open** for anyone to use. Learn, share, and build on 
 ---
 
 <p align="center">
-  <b>Made with ❤️ for lifelong learners</b> · <a href="https://openskill.zite.so/">openskill.zite.so</a>
+  <b>Made with ❤️ for lifelong learners</b>
 </p>
